@@ -8,7 +8,7 @@ Copy or clone this repository to `~/.claude/skills/fix/`.
 
 ## Usage
 
-```
+```text
 /fix
 /fix <submodule>
 ```
