@@ -1,5 +1,7 @@
 ---
 name: fix
+argument-hint: [submodule]
+allowed-tools: Bash(make check) Bash(make format) Bash(make lint) Bash(make coverage) Bash(make test) Bash(make test-unit) Bash(make typecheck) Read Edit
 description: Run a project's checks and fix reported issues, optionally in a submodule. Use when asked to validate or repair a codebase.
 ---
 
