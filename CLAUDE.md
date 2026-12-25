@@ -1,6 +1,6 @@
 # Fix Skill
 
-This repo contains the `fix` agent skill, which runs project checks and fixes reported issues.
+This repo contains the `fix` agent skill ([SKILL.md](SKILL.md)), which runs project checks and fixes reported issues.
 
 ## Key Convention
 
